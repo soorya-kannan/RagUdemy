@@ -12,3 +12,14 @@ python-dotenv
 pandas
 langchain-text-splitters
 pymupdf
+unstructured
+pdfminer
+python-docx
+docx2txt
+openpyxl
+jq
+matplotlib
+
+## Embedding models
+sentence-transformers
+langchain-huggingface
